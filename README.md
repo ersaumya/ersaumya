@@ -12,7 +12,7 @@ I am a Software Engineer based in Bangalore, India, with expertise in building A
 <br/>
 
 -🔭 I’m currently working on Gen AI,Angular,Azure and .Net 9.<br/>
--🌱 Currently i am learning Azure for AZ 204 Microsoft Certification and AI models used with .Net ecosystem.<br/>
+-🌱 Currently preparing for AI-200 Microsoft Certification. <br/>
 -📫 Connect with my social media handle [twitter](https://twitter.com/soumya1729).<br/>
 -😄 Pronouns: he/him/his
 
