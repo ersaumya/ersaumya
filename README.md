@@ -9,6 +9,7 @@ I am a Software Engineer based in Bangalore, India, with expertise in building A
 * Languages:-C# and Typescript <br/>
 * Tools:-Visual studio,Visual studio code,Docker,Postman <br/>
 * Cloud:-Azure,Azure Devops <br/>
+* Generative AI/LLM Integration:-RAG,AI integration to .Net application <br/>
 <br/>
 
 -🔭 I’m currently working on Gen AI,Angular,Azure and .Net 9.<br/>
